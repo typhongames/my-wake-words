@@ -1,0 +1,18 @@
+{
+  "type": "micro",
+  "wake_word": "hey alli",
+  "author": "you",
+  "website": "",
+  "model": "hey_alli.tflite",
+  "version": 2,
+  "trained_languages": [
+    "en"
+  ],
+  "micro": {
+    "probability_cutoff": 0.5,
+    "sliding_window_average_size": 10,
+    "tensor_arena_size": 65536,
+    "feature_step_size": 10,
+    "minimum_esphome_version": "2024.7.0"
+  }
+}
