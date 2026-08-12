@@ -3,11 +3,9 @@
   "wake_word": "hey alli",
   "author": "you",
   "website": "",
-  "model": "hey_alli.tflite",
+  "model": "https://raw.githubusercontent.com/typhongames/my-wake-words/main/hey_alli.tflite",
   "version": 2,
-  "trained_languages": [
-    "en"
-  ],
+  "trained_languages": ["en"],
   "micro": {
     "probability_cutoff": 0.5,
     "sliding_window_size": 10,
